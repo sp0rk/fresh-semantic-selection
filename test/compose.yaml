@@ -1,0 +1,6 @@
+services:
+  web:
+    image: nginx
+    labels: ["café", "myRoute:blue"]
+  cache:
+    image: redis

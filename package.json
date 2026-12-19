@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/sinelaw/fresh/v0.5.13/crates/fresh-editor/plugins/schemas/package.schema.json",
+  "name": "semantic-selection",
+  "version": "0.1.0",
+  "description": "Expand and shrink structural selections in the Fresh terminal editor",
+  "type": "plugin",
+  "author": "Julian Jurec",
+  "license": "MIT",
+  "repository": "https://github.com/sp0rk/fresh-semantic-selection",
+  "keywords": ["selection", "editing", "yaml", "shell", "json"],
+  "fresh": {
+    "min_version": "0.5.13",
+    "entry": "semantic-selection.ts"
+  },
+  "scripts": {
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test test/selection.test.mjs"
+  }
+}
